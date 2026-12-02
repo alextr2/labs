@@ -104,14 +104,17 @@ main {
 .commands {
   max-width: 1000px;
   margin: 0 auto;
-  display: flex;          /* групи команд стоять у рядок */
-  flex-wrap: wrap;        /* якщо не влазять — переносяться на новий рядок */
-  gap: 30px;              /* відстань між групами */
+  display: flex;          /* 4 колонки стоять у рядок */
+  gap: 30px;              /* відстань між колонками */
   font-size: 13px;
 }
 
+.commands .col {
+  flex: 1;                /* колонки однакової ширини */
+}
+
 .commands section {
-  flex: 1 1 200px;        /* кожна група мінімум 200px, решту місця ділять порівну */
+  margin-bottom: 10px;
 }
 
 .commands h2 { font-size: 20px; margin: 0 0 8px; }
@@ -129,7 +132,14 @@ main {
   margin-bottom: 12px;
 }
 
-/* На вузьких екранах flex-wrap сам переносить групи в 2 або 1 колонку */
+/* Вужче 900px — по 2 колонки в рядок, на телефоні — 1 */
+@media (max-width: 900px) {
+  .commands      { flex-wrap: wrap; }
+  .commands .col { flex: 1 1 40%; }
+}
+@media (max-width: 500px) {
+  .commands .col { flex: 1 1 100%; }
+}
 
 /* ===== Головна сторінка (для Netlify) ===== */
 .menu {

@@ -20,83 +20,91 @@
 
   <main>
     <div class="commands">
-            <section>
-        <h2 class="blue">Create a Repository</h2>
-        <p>Створити новий локальний репозиторій</p>
-        <code>$ git init [project name]</code>
-        <p>Завантажити існуючий репозиторій</p>
-        <code>$ git clone my_url</code>
-      </section>
-      <section>
-        <h2 class="blue">Observe your Repository</h2>
-        <p>Показати нові або змінені файли, які ще не закомічені</p>
-        <code>$ git status</code>
-        <p>Показати зміни у файлах, ще не доданих до індексу</p>
-        <code>$ git diff</code>
-        <p>Показати зміни у файлах, доданих до індексу</p>
-        <code>$ git diff --cached</code>
-        <p>Показати всі зміни (додані й не додані)</p>
-        <code>$ git diff HEAD</code>
-        <p>Показати різницю між двома комітами</p>
-        <code>$ git diff commit1 commit2</code>
-        <p>Показати, хто і коли змінював кожен рядок файлу</p>
-        <code>$ git blame [file]</code>
-        <p>Показати зміни файлу в певному коміті</p>
-        <code>$ git show [commit]:[file]</code>
-        <p>Показати всю історію змін</p>
-        <code>$ git log</code>
-        <p>Історія змін файлу або папки разом із різницями</p>
-        <code>$ git log -p [file/directory]</code>
-      </section>
-      <section>
-        <h2 class="green">Working with Branches</h2>
-        <p>Список усіх локальних гілок</p>
-        <code>$ git branch</code>
-        <p>Список усіх гілок, локальних і віддалених</p>
-        <code>$ git branch -av</code>
-        <p>Перейти на гілку my_branch і оновити робочі файли</p>
-        <code>$ git checkout my_branch</code>
-        <p>Створити нову гілку new_branch</p>
-        <code>$ git branch new_branch</code>
-        <p>Видалити гілку my_branch</p>
-        <code>$ git branch -d my_branch</code>
-        <p>Злити гілку branch_a у branch_b</p>
-        <code>$ git checkout branch_b<br>$ git merge branch_a</code>
-        <p>Позначити поточний коміт тегом</p>
-        <code>$ git tag my_tag</code>
-      </section>
-      <section>
-        <h2 class="green">Make a change</h2>
-        <p>Додати файл до індексу, підготувати до коміту</p>
-        <code>$ git add [file]</code>
-        <p>Додати всі змінені файли до індексу</p>
-        <code>$ git add .</code>
-        <p>Зберегти всі файли з індексу в історії (коміт)</p>
-        <code>$ git commit -m "commit message"</code>
-        <p>Закомітити всі відстежувані файли</p>
-        <code>$ git commit -am "commit message"</code>
-        <p>Прибрати файл з індексу, зберігши зміни</p>
-        <code>$ git reset [file]</code>
-        <p>Скасувати всі зміни до останнього коміту</p>
-        <code>$ git reset --hard</code>
-      </section>
-      <section>
-        <h2 class="orange">Synchronize</h2>
-        <p>Отримати останні зміни з сервера (без злиття)</p>
-        <code>$ git fetch</code>
-        <p>Отримати зміни з сервера і злити</p>
-        <code>$ git pull</code>
-        <p>Отримати зміни з сервера і зробити rebase</p>
-        <code>$ git pull --rebase</code>
-        <p>Відправити локальні зміни на сервер</p>
-        <code>$ git push</code>
-      </section>
-      <section>
-        <h2 class="orange">Finally!</h2>
-        <p>Якщо щось незрозуміло — довідка Git</p>
-        <code>$ git command --help</code>
-        <p>Або офіційне навчання GitHub: <a href="https://training.github.com/">https://training.github.com/</a></p>
-      </section>
+      <div class="col">   <!-- колонка 1 -->
+        <section>
+          <h2 class="blue">Create a Repository</h2>
+          <p>Створити новий локальний репозиторій</p>
+          <code>$ git init [project name]</code>
+          <p>Завантажити існуючий репозиторій</p>
+          <code>$ git clone my_url</code>
+        </section>
+        <section>
+          <h2 class="blue">Observe your Repository</h2>
+          <p>Показати нові або змінені файли, які ще не закомічені</p>
+          <code>$ git status</code>
+          <p>Показати зміни у файлах, ще не доданих до індексу</p>
+          <code>$ git diff</code>
+          <p>Показати зміни у файлах, доданих до індексу</p>
+          <code>$ git diff --cached</code>
+          <p>Показати всі зміни (додані й не додані)</p>
+          <code>$ git diff HEAD</code>
+          <p>Показати різницю між двома комітами</p>
+          <code>$ git diff commit1 commit2</code>
+          <p>Показати, хто і коли змінював кожен рядок файлу</p>
+          <code>$ git blame [file]</code>
+          <p>Показати зміни файлу в певному коміті</p>
+          <code>$ git show [commit]:[file]</code>
+          <p>Показати всю історію змін</p>
+          <code>$ git log</code>
+          <p>Історія змін файлу або папки разом із різницями</p>
+          <code>$ git log -p [file/directory]</code>
+        </section>
+      </div>
+      <div class="col">   <!-- колонка 2 -->
+        <section>
+          <h2 class="green">Working with Branches</h2>
+          <p>Список усіх локальних гілок</p>
+          <code>$ git branch</code>
+          <p>Список усіх гілок, локальних і віддалених</p>
+          <code>$ git branch -av</code>
+          <p>Перейти на гілку my_branch і оновити робочі файли</p>
+          <code>$ git checkout my_branch</code>
+          <p>Створити нову гілку new_branch</p>
+          <code>$ git branch new_branch</code>
+          <p>Видалити гілку my_branch</p>
+          <code>$ git branch -d my_branch</code>
+          <p>Злити гілку branch_a у branch_b</p>
+          <code>$ git checkout branch_b<br>$ git merge branch_a</code>
+          <p>Позначити поточний коміт тегом</p>
+          <code>$ git tag my_tag</code>
+        </section>
+      </div>
+      <div class="col">   <!-- колонка 3 -->
+        <section>
+          <h2 class="green">Make a change</h2>
+          <p>Додати файл до індексу, підготувати до коміту</p>
+          <code>$ git add [file]</code>
+          <p>Додати всі змінені файли до індексу</p>
+          <code>$ git add .</code>
+          <p>Зберегти всі файли з індексу в історії (коміт)</p>
+          <code>$ git commit -m "commit message"</code>
+          <p>Закомітити всі відстежувані файли</p>
+          <code>$ git commit -am "commit message"</code>
+          <p>Прибрати файл з індексу, зберігши зміни</p>
+          <code>$ git reset [file]</code>
+          <p>Скасувати всі зміни до останнього коміту</p>
+          <code>$ git reset --hard</code>
+        </section>
+      </div>
+      <div class="col">   <!-- колонка 4 -->
+        <section>
+          <h2 class="orange">Synchronize</h2>
+          <p>Отримати останні зміни з сервера (без злиття)</p>
+          <code>$ git fetch</code>
+          <p>Отримати зміни з сервера і злити</p>
+          <code>$ git pull</code>
+          <p>Отримати зміни з сервера і зробити rebase</p>
+          <code>$ git pull --rebase</code>
+          <p>Відправити локальні зміни на сервер</p>
+          <code>$ git push</code>
+        </section>
+        <section>
+          <h2 class="orange">Finally!</h2>
+          <p>Якщо щось незрозуміло — довідка Git</p>
+          <code>$ git command --help</code>
+          <p>Або офіційне навчання GitHub: <a href="https://training.github.com/">https://training.github.com/</a></p>
+        </section>
+      </div>
     </div>
   </main>
 
