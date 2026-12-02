@@ -1,0 +1,150 @@
+/* ===== Спільні стилі для register.html і git_commands.html ===== */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;   /* шапка, вміст, футер — один під одним */
+}
+
+/* ---------- Шапка ---------- */
+.site-header {
+  background: #42a5f5;
+  border-bottom: 2px solid #e53935;   /* червона лінія під шапкою */
+  padding: 8px 20px;
+  display: flex;
+  justify-content: space-between;     /* назва ліворуч, меню праворуч */
+  align-items: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.site-header .author {
+  margin: 0 0 0 15px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.site-header nav a {
+  color: #000;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.site-header nav a:hover { text-decoration: underline; }
+
+/* ---------- Вміст ---------- */
+main {
+  flex: 1;          /* займає все місце між шапкою і футером */
+  padding: 15px;
+}
+
+/* ---------- Футер ---------- */
+.site-footer {
+  background: #263238;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ===== Форма реєстрації ===== */
+.form-box {
+  width: 320px;
+  margin: 0 auto;              /* по центру */
+  border: 1px solid #bbb;
+}
+
+.form-title {
+  margin: 0;
+  background: #42a5f5;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.form-box form { padding: 15px; }
+
+.form-box label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.form-box label.big { font-size: 14px; }   /* "Навчальна група" трохи більша */
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+}
+
+.form-actions { text-align: right; }
+
+.form-actions button {
+  padding: 6px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== Сторінка команд Git ===== */
+.commands {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;          /* групи команд стоять у рядок */
+  flex-wrap: wrap;        /* якщо не влазять — переносяться на новий рядок */
+  gap: 30px;              /* відстань між групами */
+  font-size: 13px;
+}
+
+.commands section {
+  flex: 1 1 200px;        /* кожна група мінімум 200px, решту місця ділять порівну */
+}
+
+.commands h2 { font-size: 20px; margin: 0 0 8px; }
+
+.blue   { color: #4a9fd5; }
+.green  { color: #6ab04c; }
+.orange { color: #f0932b; }
+
+.commands p { margin: 0 0 4px; color: #444; }
+
+.commands code {
+  display: block;
+  font-family: Consolas, monospace;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* На вузьких екранах flex-wrap сам переносить групи в 2 або 1 колонку */
+
+/* ===== Головна сторінка (для Netlify) ===== */
+.menu {
+  max-width: 400px;
+  margin: 30px auto;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background: #42a5f5;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.menu a:hover { background: #1e88e5; }
