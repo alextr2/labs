@@ -8,14 +8,16 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     .block {
-      margin: 3px;             
-      border: 1px solid #fff;  
+      margin: 3px;              /* відступ між блоками 3px */
+      border: 1px solid #fff;   /* біла рамка 1px */
       color: #fff;
       font-family: Arial, sans-serif;
       text-align: center;
     }
 
+    /* Кольори блоків */
     .header  { background: #5b9bd5; }
+    .header a { color: #fff; }       /* посилання "Реєстрація" біле */
     .block1  { background: #5ed1d4; }
     .block2  { background: #e26b6b; }
     .block3  { background: #32a374; }
@@ -23,6 +25,7 @@
     .sidebar { background: #6f7e80; }
     .footer  { background: #c55a11; }
 
+    /* Кожному блоку даємо ім'я області сітки */
     .header  { grid-area: header; }
     .block1  { grid-area: b1; }
     .block2  { grid-area: b2; }
@@ -31,10 +34,11 @@
     .sidebar { grid-area: sidebar; }
     .footer  { grid-area: footer; }
 
+    /* < 500px: одна колонка, блоки один під одним */
     .wrapper {
       display: grid;
-      min-height: 100vh;      
-      grid-auto-rows: minmax(100px, 1fr); 
+      min-height: 100vh;         /* сітка на весь екран */
+      grid-auto-rows: minmax(100px, 1fr);  /* рядки однакові, мін. 100px */
       grid-template-areas:
         "header"
         "b1"
@@ -45,6 +49,7 @@
         "footer";
     }
 
+    /* ≥ 500px: дві колонки */
     @media (min-width: 500px) {
       .wrapper {
         grid-template-areas:
@@ -57,6 +62,7 @@
       }
     }
 
+    /* ≥ 750px: три колонки, Content займає 2 рядки */
     @media (min-width: 750px) {
       .wrapper {
         grid-auto-rows: 1fr;
@@ -69,6 +75,7 @@
       }
     }
 
+    /* ≥ 950px: чотири колонки — макет як на зразку */
     @media (min-width: 950px) {
       .wrapper {
         grid-template-areas:
@@ -79,6 +86,7 @@
       }
     }
 
+    /* ≥ 1200px: більший шрифт */
     @media (min-width: 1200px) {
       .block { font-size: 20px; }
     }
@@ -86,7 +94,7 @@
 </head>
 <body>
   <div class="wrapper">
-    <div class="block header">Header</div>
+    <div class="block header">Header · <a href="register.html">Реєстрація</a></div>
     <div class="block block1">Block 1</div>
     <div class="block block2">Block 2</div>
     <div class="block block3">Block 3</div>
